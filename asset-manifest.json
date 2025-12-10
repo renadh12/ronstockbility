@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ronstockbility/static/css/main.f6d6beda.css",
+    "main.js": "/ronstockbility/static/js/main.277d6caf.js",
+    "static/js/453.5c6f9b77.chunk.js": "/ronstockbility/static/js/453.5c6f9b77.chunk.js",
+    "index.html": "/ronstockbility/index.html",
+    "main.f6d6beda.css.map": "/ronstockbility/static/css/main.f6d6beda.css.map",
+    "main.277d6caf.js.map": "/ronstockbility/static/js/main.277d6caf.js.map",
+    "453.5c6f9b77.chunk.js.map": "/ronstockbility/static/js/453.5c6f9b77.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f6d6beda.css",
+    "static/js/main.277d6caf.js"
+  ]
+}
